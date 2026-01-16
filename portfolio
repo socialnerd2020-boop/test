@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vincent — Strategy + Systems</title>
+  <style>
+    :root { --bg:#0b0d12; --card:#121723; --text:#e9ecf1; --muted:#a6afc3; --accent:#7c5cff; }
+    body{ margin:0; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+          background:linear-gradient(180deg,#0b0d12 0%, #0b0d12 40%, #0f1220 100%); color:var(--text); }
+    .wrap{ max-width:980px; margin:0 auto; padding:56px 20px; }
+    .nav{ display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:40px; }
+    .logo{ font-weight:800; letter-spacing:.3px; }
+    .nav a{ color:var(--muted); text-decoration:none; margin-left:14px; font-weight:600; }
+    .hero{ display:grid; grid-template-columns: 1.2fr .8fr; gap:28px; align-items:center; }
+    .h1{ font-size:44px; line-height:1.05; margin:0 0 14px; }
+    .sub{ color:var(--muted); font-size:18px; line-height:1.5; margin:0 0 22px; }
+    .btns{ display:flex; gap:12px; flex-wrap:wrap; }
+    .btn{ padding:12px 16px; border-radius:14px; border:1px solid rgba(255,255,255,.12);
+          text-decoration:none; font-weight:700; }
+    .primary{ background:var(--accent); color:white; border-color:transparent; }
+    .secondary{ color:var(--text); background:rgba(255,255,255,.04); }
+    .card{ background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.10);
+           border-radius:18px; padding:18px; }
+    .grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:36px; }
+    h2{ margin:54px 0 14px; font-size:22px; }
+    .muted{ color:var(--muted); }
+    .pill{ display:inline-block; padding:6px 10px; border-radius:999px; background:rgba(124,92,255,.16);
+           color:#cfc6ff; font-weight:700; font-size:13px; margin-bottom:10px; }
+    .list{ margin:10px 0 0; padding-left:18px; color:var(--muted); }
+    .two{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .footer{ margin-top:60px; color:var(--muted); font-size:14px; }
+    @media (max-width:860px){ .hero{ grid-template-columns:1fr; } .grid{ grid-template-columns:1fr; } .two{ grid-template-columns:1fr; } .h1{ font-size:36px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="logo">Vincent</div>
+      <div>
+        <a href="#offers">Offers</a>
+        <a href="#work">Sample Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div>
+        <div class="pill">Strategy + Systems</div>
+        <h1 class="h1">I help brands grow smarter with category strategy, assortment decisions, and simple execution systems.</h1>
+        <p class="sub">Practical consulting for teams that want clarity, momentum, and measurable outcomes — without the fluff.</p>
+        <div class="btns">
+          <a class="btn primary" href="#contact">Book a consult</a>
+          <a class="btn secondary" href="#work">View sample work</a>
+        </div>
+      </div>
+      <div class="card">
+        <strong>Quick snapshot</strong>
+        <p class="muted" style="margin:10px 0 0;">Category-focused consulting • frameworks + templates • dashboards • decision support</p>
+        <ul class="list">
+          <li>Assortment & merchandising audits</li>
+          <li>Growth strategy sprints</li>
+          <li>Ongoing advisory</li>
+        </ul>
+      </div>
+    </section>
+
+    <h2 id="offers">What I offer</h2>
+    <div class="grid">
+      <div class="card">
+        <strong>Category & Assortment Audit (2 weeks)</strong>
+        <p class="muted">Find what’s working, what’s dragging, and where to focus next.</p>
+        <ul class="list">
+          <li>Opportunity map + priorities</li>
+          <li>Recommendations by impact/effort</li>
+          <li>Action plan deck</li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Growth Strategy Sprint (1 week)</strong>
+        <p class="muted">One goal. One plan. Clear execution steps.</p>
+        <ul class="list">
+          <li>Define KPI + success metrics</li>
+          <li>Strategy brief + roadmap</li>
+          <li>Dashboard template</li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Ongoing Advisory (monthly)</strong>
+        <p class="muted">Iteration, accountability, and decision support.</p>
+        <ul class="list">
+          <li>Weekly/biweekly calls</li>
+          <li>Roadmap updates</li>
+          <li>Performance tracking</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 id="work">Sample work (templates + examples)</h2>
+    <div class="two">
+      <div class="card">
+        <strong>Frameworks</strong>
+        <p class="muted">These are real templates I use (sanitized).</p>
+        <ul class="list">
+          <li>Assortment decision scorecard (PDF)</li>
+          <li>Promo planning checklist (PDF)</li>
+          <li>KPI dashboard template (Sheets/Excel)</li>
+        </ul>
+        <p class="muted" style="margin-top:10px;">(Replace with links once you upload assets.)</p>
+      </div>
+      <div class="card">
+        <strong>Example engagement</strong>
+        <p class="muted">A realistic “what you get” walkthrough.</p>
+        <ul class="list">
+          <li>Week 1: audit + insights</li>
+          <li>Week 2: action plan + KPI tracking</li>
+          <li>Outcome: prioritized roadmap + next steps</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 id="process">How it works</h2>
+    <div class="grid">
+      <div class="card"><strong>1) Align</strong><p class="muted">Goal, constraints, and what success looks like.</p></div>
+      <div class="card"><strong>2) Analyze</strong><p class="muted">Data + customer + category + competition.</p></div>
+      <div class="card"><strong>3) Design</strong><p class="muted">Prioritized plan with clear owners and metrics.</p></div>
+    </div>
+
+    <h2 id="contact">Contact</h2>
+    <div class="card">
+      <p class="muted" style="margin:0 0 10px;">Want to talk? Send a note with your goal and timeline.</p>
+      <p style="margin:0;"><strong>Email:</strong> yourname@email.com</p>
+      <p style="margin:8px 0 0;"><strong>Calendly:</strong> https://calendly.com/your-link</p>
+    </div>
+
+    <div class="footer">© <span id="y"></span> Vincent • Built for clarity and momentum.</div>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
